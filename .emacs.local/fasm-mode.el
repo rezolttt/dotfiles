@@ -454,7 +454,9 @@
              ((equal prev-indent "fasm-label")
               ;; (indent-to 0)
               ;; 上面的那个命令根本不会缩进 这样看似是合理的 所以增加下面这句:
-              (message "do not indent at all !"))
+              (message "do not indent at all !")
+              ;;(indent-to 4)
+              )
              ((< curr-indent prev-indent)
               (indent-to prev-indent))
              ((>= curr-indent prev-indent)

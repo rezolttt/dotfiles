@@ -190,6 +190,8 @@
 
 (yas-global-mode 1)
 
+(setq yas-indent-line 'fixed)
+
 ;;; word-wrap
 (defun rc/enable-word-wrap ()
   (interactive)
@@ -330,5 +332,10 @@ compilation-error-regexp-alist-alist
 
 ;;; Follow symbolic links to version-controlled files
 (setq vc-follow-symlinks t)
+
+(setq backup-directory-alist `(("." . "~/.emacs_saves")))
+
+(setq auto-save-file-name-transforms
+      `((".*" "~/.emacs_saves/" t)))
 
 (load-file custom-file)
